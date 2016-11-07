@@ -29,8 +29,7 @@ python开发自动化测试群291184506
 可能没有python3，需要下载安装，以centos为例，rpm安装的python3可能发生No module named '_sqlite3'错误。
 
 
-```
-#!python
+```python
 
 # yum install readline-devel tk-devel tcl-devel  openssl-devel   sqlite-devel
 
@@ -46,8 +45,7 @@ python开发自动化测试群291184506
 校验django安装
 
 
-```
-#!python
+```python
 
 [test@public01 ch01]$ python3
 Python 3.5.2 (default, Oct 11 2016, 15:46:25)
